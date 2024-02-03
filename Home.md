@@ -53,12 +53,8 @@ the _addEventListener()_ method of the _EventTarget interface_ sets up function 
 
  `document.body.style.backgroundColor`
 document -> Specifies the beginning and end of the document body
-The Document.body property represents the <body> or <frameset> node of the current document, or null if no such element exists.
-color.textContent 
-__The textContent property of the [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) interface represents the text content of the node and its descendants.
+The `Document.body` property represents the `<body> or <frameset>` node of the current document, or `null` if no such element exists.
 
- _document.body.style.backgroundColor_
-document -> Specifies the beginning and end of the document bodydocument -> Specifies the beginning and end of the document body
-The Document.body property represents the <body> or <frameset> node of the current document, or null if no such element exists.
-The _Document.body_ property represents the` <body> or <frameset>` node of the current document, or null if no such element exists.
-_color.textContent_  The _textContent_ property of the [`Node`]_interface_ represents the text content of the node and its descendants.
+
+_color.textContent _
+The `textContent` property of the `[Node]` interface represents the text content of the node and its descendants.
