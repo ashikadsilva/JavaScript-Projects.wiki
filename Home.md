@@ -39,7 +39,7 @@ Key points:
     content,styling and behavior.
   * IDs should be _unique_ within a document:If you have multiple elements with the same ID, _getElementById_ will only return the first one it finds
   * There are other ways to find _elements_ in a document, such as using the _querySelector_ and _querySelectorAll_ methods, but _getElementById_ is often the most efficient choice when you know the element's ID.
-Ex: <!DOCTYPE html>
+Ex: /* <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -71,4 +71,4 @@ Ex: <!DOCTYPE html>
   </script>
 </body>
 </html>
-
+*/
