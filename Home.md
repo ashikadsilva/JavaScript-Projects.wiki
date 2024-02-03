@@ -68,5 +68,4 @@ Ex: Understanding getElementById
     console.log("**Now try clicking the button to see the changes!**");
   </script>
 </body>
-</html>
 */
