@@ -39,4 +39,36 @@ Key points:
     content,styling and behavior.
   * IDs should be _unique_ within a document:If you have multiple elements with the same ID, _getElementById_ will only return the first one it finds
   * There are other ways to find _elements_ in a document, such as using the _querySelector_ and _querySelectorAll_ methods, but _getElementById_ is often the most efficient choice when you know the element's ID.
+Ex: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Understanding getElementById</title>
+</head>
+<body>
+  <h1 id="main-heading">This is the main heading</h1>
+  <p id="paragraph-text">This is a paragraph with some text.</p>
+  <button id="change-button">Change Text</button>
+  <script>
+     //retrieve elements using getElementById
+   // Get references to the elements
+    const heading = document.getElementById("main-heading");
+    const paragraph = document.getElementById("paragraph-text");
+    const button = document.getElementById("change-button");
+
+    console.log("**Retrieved elements:**");
+    console.log("Heading:", heading); // Outputs the heading element object
+    console.log("Paragraph:", paragraph); 
+    console.log("Button:", button);
+
+    // Use the retrieved elements to modify the page
+    button.addEventListener("click", function() {
+      console.log("**Button clicked! Changing text...");
+      paragraph.textContent = "The text has been changed!";
+      heading.style.color = "blue";
+    });
+    console.log("**Now try clicking the button to see the changes!**");
+  </script>
+</body>
+</html>
 
