@@ -76,5 +76,8 @@ __color.textContent__
 
 The `textContent` property of the `[Node]` interface represents the text content of the node and its descendants.
 
-__Math.floor()__
+__Math.floor()__ && __Math.random()__
+
 produce length till (3.6152064193426057)
+
+return Math.random(); this will display number from 0 to 1 but will never be 1 (0.9531521693292528)
