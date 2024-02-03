@@ -45,7 +45,10 @@ Ex: Understanding getElementById
   <p id="paragraph-text">This is a paragraph with some text.</p>
   <button id="change-button">Change Text</button>
   <script>
-     //retrieve elements using getElementById
+    //retrieve elements using getElementById
+    console.log("**Explanation:**");
+    console.log("The getElementById() method is used to access specific HTML elements based on their unique IDs.");
+    console.log("It's like having a direct line to a particular element in your document library.");
    // Get references to the elements
     const heading = document.getElementById("main-heading");
     const paragraph = document.getElementById("paragraph-text");
