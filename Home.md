@@ -8,7 +8,7 @@ https://johnsmilga.com/
 
 `window.document` returns a _reference_ to the _document_ contained in the _window_
 
-_`document object`_
+_document object_
   `console.log(window.document.title);`
 
  the `document` _interface_ represents any web page loaded on the web browser and serves as a _entry point_ into the web page's content, which is _DOM_ tree.
