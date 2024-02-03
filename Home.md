@@ -39,12 +39,7 @@ Key points:
     content,styling and behavior.
   * IDs should be _unique_ within a document:If you have multiple elements with the same ID, _getElementById_ will only return the first one it finds
   * There are other ways to find _elements_ in a document, such as using the _querySelector_ and _querySelectorAll_ methods, but _getElementById_ is often the most efficient choice when you know the element's ID.
-Ex: /* <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Understanding getElementById</title>
-</head>
+Ex: Understanding getElementById
 <body>
   <h1 id="main-heading">This is the main heading</h1>
   <p id="paragraph-text">This is a paragraph with some text.</p>
