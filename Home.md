@@ -6,6 +6,19 @@ Welcome to the Study-Material wiki!
 
 https://johnsmilga.com/
 
+
+__Key concepts covered:__
+* arrays
+* document.getElementById()
+* document.querySelector()
+* addEventListener()
+* document.body.style.backgroundColor
+* Math.floor()
+* Math.random()
+* array.length
+* DOM
+
+__DOM__
 `window.document` returns a _reference_ to the _document_ contained in the _window_
 
 _document object_
@@ -20,7 +33,7 @@ It provides functionality globally to the document, like how to obtain page's UR
 
 The _document_ method _interface_ describes the common properties and methods for any kind of document. depending on the documents type`(HTML, XML, SVG)` a larger API available:
 
-`document.getElementById()`
+__document.getElementById()__
 
 * the __getElementById__ method of the _document_ interface returns an _Element_ object representing the _element_ whose id property matches the specific string.
 * since element IDs are required to be unique if specified, they are useful way to get access to a specific element quickly.
@@ -44,17 +57,24 @@ __Key points:__
   * Once you have an _element_ Object, you can use it to modify the elements 
     content,styling and behavior.
   * IDs should be _unique_ within a document :If you have multiple elements with the same ID, _getElementById_ will only return the first one it finds
-  * There are other ways to find _elements_ in a document, such as using the _querySelector_ and _querySelectorAll_ methods, but _getElementById_ is often the most efficient choice when you know the element's ID.
+  * There are other ways to find _elements_ in a document, such as using the ___querySelector___ and __querySelectorAll__ methods, but __getElementById__ is often the most efficient choice when you know the element's ID.
+
 Ex: Understanding getElementById
+
 _D:\React-Projects\javaScript-projects\color-flipper\Dom.html_
 
-__EventTarget:__ _addEventListener()_ method
+__EventTarget: addEventListener() method__
+
 the _addEventListener()_ method of the _EventTarget interface_ sets up function that will be called whenever the specified event is delivered to the target .
 
- `document.body.style.backgroundColor`
+__document.body.style.backgroundColor__
+
 document -> Specifies the beginning and end of the document body
 The `Document.body` property represents the `<body> or <frameset>` node of the current document, or `null` if no such element exists.
 
+__color.textContent__
 
-_color.textContent _
 The `textContent` property of the `[Node]` interface represents the text content of the node and its descendants.
+
+__Math.floor()__
+produce length till (3.6152064193426057)
