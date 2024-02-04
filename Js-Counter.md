@@ -40,15 +40,14 @@ __querySelectorAll()__
 
 for more info: https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector
 
-
-Example:  
-<div class="container">
-   <span id="value">0</span> 
-   <div class="button-container">
-        <button class="btn decrease">Decrease</button>
-        <button class="btn reset">Reset</button>
-        <button class="btn increase">Increase</button>
-   </div>
-</div>
+![image](https://github.com/ashikadsilva/Study-Material/assets/92381352/d06bd784-ac33-43f5-9766-5e1db30bc38c)
 
 Js:  
+
+const value = document.querySelector("#value");
+
+const btns = document.querySelectorAll(".btn");
+
+console.log(btns);
+
+![image](https://github.com/ashikadsilva/Study-Material/assets/92381352/1a9c18f4-94ce-4e3c-87da-1a93a615c708)
