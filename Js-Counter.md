@@ -51,3 +51,8 @@ const btns = document.querySelectorAll(".btn");
 console.log(btns);
 
 ![image](https://github.com/ashikadsilva/Study-Material/assets/92381352/1a9c18f4-94ce-4e3c-87da-1a93a615c708)
+
+
+__Event.currentTarget__
+* the currentTarget read-only property of the `Event` interface identifies element to which the event handler has been attached.
+
