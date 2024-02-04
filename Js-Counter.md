@@ -56,3 +56,6 @@ console.log(btns);
 __Event.currentTarget__
 * the currentTarget read-only property of the `Event` interface identifies element to which the event handler has been attached.
 
+__Event.Target__
+* read-only property  is a reference to the object onto which the event was dispatched.
+
